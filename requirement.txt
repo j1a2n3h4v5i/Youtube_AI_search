@@ -1,0 +1,5 @@
+endee
+sentence-transformers
+youtube-transcript-api
+google-api-python-client
+streamlit
